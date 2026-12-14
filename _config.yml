@@ -23,8 +23,8 @@ email: robert_mabbs@mines.edu
 description: >- # this means to ignore newlines until "baseurl:"
   The personal website of Robert Mabbs, housing things he thinks are cool, and 
   a portfolio of some of the projects he has worked on.
-baseurl: "robotmabbs" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "https://robotmabbs.github.io" # the base hostname & protocol for your site
 github_username:  RobotMabbs
 
 # Build settings
